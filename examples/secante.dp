@@ -1,0 +1,56 @@
+lezione: Dalla secante alla tangente
+
+# Dalla secante alla tangente
+@g = plot x^2/4  x:[-1,5]  A=(1) B=(4)  secante:A-B  tg:A // Grafico: la secante
+@d = def "Rapporto incrementale" $\frac{f(x+h)-f(x)}{h}$
+
+Oggi capiamo da dove nasce la derivata. {g}Questa curva è la funzione $f(x)=x^2/4$.
+Scegliamo {g.A}un punto A, e {g.B}un secondo punto B, più avanti.
+Tracciamo {g.secante}la retta che passa per A e per B: si chiama secante.
+La sua pendenza dice quanto sale la curva per ogni passo in orizzontale. Si calcola con {d}il rapporto incrementale.
+
+Ora avviciniamo B ad A. {g.B->A}Guarda: la secante ruota, e quando B arriva su A diventa {g.tg}la tangente.
+
+# Perché serve il limite
+@l = punti "Pendenza della secante di $x^2$ in $x=1$"
+  - con $h=1$ la pendenza è $3$
+  - con $h=0{,}1$ la pendenza è $2{,}1$
+  - con $h=0{,}01$ la pendenza è $2{,}01$
+  - al limite, con $h \to 0$, la pendenza è $2$
+
+Proviamo con dei numeri, sulla funzione x al quadrato nel punto uno. {l}Con h uguale a uno, la secante ha pendenza tre.
+{l}Con h uguale a zero virgola uno, la pendenza è due virgola uno. {l}Con h uguale a zero virgola zero uno, è due virgola zero uno.
+Più h si avvicina a zero, più la pendenza si avvicina a due. {l}Ecco il punto: la pendenza della tangente è proprio quel due.
+Non possiamo mettere h uguale a zero, perché divideremmo zero per zero. Per questo ci serve il limite.
+
+# La definizione di derivata
+@f = formula $f'(x) = \part{l}{\lim_{h \to 0}} \part{r}{\frac{f(x+h)-f(x)}{h}}$ | l: limite per h che tende a zero; r: rapporto incrementale // Formula della derivata
+
+Mettiamo tutto insieme. {f}Questa è la derivata di f in x.
+{f.r}Qui riconosci il rapporto incrementale, che già conosci. {f.l}Davanti scriviamo il limite per h che tende a zero.
+In parole povere: la derivata è la pendenza della secante, quando i due punti arrivano a coincidere.
+
+# Un esempio: la derivata di x al quadrato
+@p = proof "Derivata di $x^2$"
+  \frac{(x+h)^2-x^2}{h} | scriviamo il rapporto incrementale
+  = \frac{2xh+h^2}{h} | sviluppiamo il quadrato
+  = 2x+h | semplifichiamo h
+  \to 2x | facciamo tendere h a zero
+
+Calcoliamo la derivata di x al quadrato. {p}Partiamo dal rapporto incrementale.
+{p}Sviluppiamo il quadrato: restano due x h, più h al quadrato.
+{p}Semplifichiamo la h sopra e sotto. {p}Ora h tende a zero, e rimane soltanto due x.
+La derivata di x al quadrato è due x. In x uguale a uno vale due, esattamente come avevamo visto con i numeri.
+
+# Secante o tangente?
+@c = compare "Secante" | "Tangente" // Confronto: secante e tangente
+  punti in comune | due | uno solo
+  pendenza | rapporto incrementale | derivata $f'(x)$
+  quando | $h \ne 0$ | $h \to 0$
+
+Mettiamo a confronto le due rette. {c}La secante taglia la curva in due punti, la tangente la tocca in uno solo.
+{c}La pendenza della secante è il rapporto incrementale, quella della tangente è la derivata.
+{c}Con h diverso da zero abbiamo una secante. Solo quando h tende a zero arriviamo alla tangente.
+? Quando B coincide con A, quanto vale $h$? = zero
+
+Ricorda: la derivata è il limite delle pendenze delle secanti.

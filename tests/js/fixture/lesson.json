@@ -1,0 +1,745 @@
+{
+ "title": "Prova del player",
+ "total_ms": 60000,
+ "scenes": [
+  {
+   "id": "s1",
+   "title": "Formula e definizione",
+   "start_ms": 0
+  },
+  {
+   "id": "s2",
+   "title": "Dimostrazione e confronto",
+   "start_ms": 15000
+  },
+  {
+   "id": "s3",
+   "title": "Dalla secante alla tangente",
+   "start_ms": 36000
+  },
+  {
+   "id": "s4",
+   "title": "Schema e figura",
+   "start_ms": 47000
+  }
+ ],
+ "sentences": [
+  {
+   "id": "t0",
+   "scene": "s1",
+   "kind": "sentence",
+   "start_ms": 500,
+   "end_ms": 3500,
+   "text": "Partiamo dalla formula di Einstein.",
+   "words": [
+    {
+     "w": "Partiamo",
+     "s": 500,
+     "e": 1100
+    },
+    {
+     "w": "dalla",
+     "s": 1200,
+     "e": 1500
+    },
+    {
+     "w": "formula",
+     "s": 1600,
+     "e": 2100
+    },
+    {
+     "w": "di",
+     "s": 2200,
+     "e": 2300
+    },
+    {
+     "w": "Einstein.",
+     "s": 2400,
+     "e": 3300
+    }
+   ]
+  },
+  {
+   "id": "t1",
+   "scene": "s1",
+   "kind": "sentence",
+   "start_ms": 4000,
+   "end_ms": 9000,
+   "text": "Qui c'è la massa e qui la velocità della luce.",
+   "words": [
+    {
+     "w": "Qui",
+     "s": 4000,
+     "e": 4300
+    },
+    {
+     "w": "c'è",
+     "s": 4400,
+     "e": 4700
+    },
+    {
+     "w": "la",
+     "s": 4800,
+     "e": 4900
+    },
+    {
+     "w": "massa",
+     "s": 5000,
+     "e": 5600
+    },
+    {
+     "w": "e",
+     "s": 5700,
+     "e": 5800
+    },
+    {
+     "w": "qui",
+     "s": 6500,
+     "e": 6800
+    },
+    {
+     "w": "la",
+     "s": 6900,
+     "e": 7000
+    },
+    {
+     "w": "velocità",
+     "s": 7100,
+     "e": 7800
+    },
+    {
+     "w": "della",
+     "s": 7900,
+     "e": 8100
+    },
+    {
+     "w": "luce.",
+     "s": 8200,
+     "e": 8800
+    }
+   ]
+  },
+  {
+   "id": "t2",
+   "scene": "s1",
+   "kind": "sentence",
+   "start_ms": 10000,
+   "end_ms": 14000,
+   "text": "Questa è una definizione.",
+   "words": [
+    {
+     "w": "Questa",
+     "s": 10000,
+     "e": 10500
+    },
+    {
+     "w": "è",
+     "s": 10600,
+     "e": 10700
+    },
+    {
+     "w": "una",
+     "s": 10800,
+     "e": 11000
+    },
+    {
+     "w": "definizione.",
+     "s": 11100,
+     "e": 12000
+    }
+   ]
+  },
+  {
+   "id": "t3",
+   "scene": "s2",
+   "kind": "sentence",
+   "start_ms": 15500,
+   "end_ms": 24000,
+   "text": "Ora la dimostrazione, passo dopo passo.",
+   "words": [
+    {
+     "w": "Ora",
+     "s": 15500,
+     "e": 15900
+    },
+    {
+     "w": "la",
+     "s": 16000,
+     "e": 16100
+    },
+    {
+     "w": "dimostrazione,",
+     "s": 16200,
+     "e": 17200
+    },
+    {
+     "w": "passo",
+     "s": 17400,
+     "e": 17800
+    },
+    {
+     "w": "dopo",
+     "s": 17900,
+     "e": 18200
+    },
+    {
+     "w": "passo.",
+     "s": 18300,
+     "e": 18800
+    }
+   ]
+  },
+  {
+   "id": "t4",
+   "scene": "s2",
+   "kind": "predict",
+   "start_ms": 25000,
+   "end_ms": 27000,
+   "text": "Quanto fa due più due?",
+   "words": [
+    {
+     "w": "Quanto",
+     "s": 25000,
+     "e": 25400
+    },
+    {
+     "w": "fa",
+     "s": 25500,
+     "e": 25600
+    },
+    {
+     "w": "due",
+     "s": 25700,
+     "e": 26000
+    },
+    {
+     "w": "più",
+     "s": 26100,
+     "e": 26300
+    },
+    {
+     "w": "due?",
+     "s": 26400,
+     "e": 26900
+    }
+   ]
+  },
+  {
+   "id": "t5",
+   "scene": "s2",
+   "kind": "sentence",
+   "start_ms": 35000,
+   "end_ms": 35900,
+   "text": "Fine.",
+   "words": [
+    {
+     "w": "Fine.",
+     "s": 35000,
+     "e": 35600
+    }
+   ]
+  },
+  {
+   "id": "t6",
+   "scene": "s3",
+   "kind": "sentence",
+   "start_ms": 36500,
+   "end_ms": 45000,
+   "text": "Prendiamo due punti sulla curva e tracciamo la secante, poi avviciniamo il secondo al primo.",
+   "words": [
+    {
+     "w": "Prendiamo",
+     "s": 36500,
+     "e": 36890
+    },
+    {
+     "w": "due",
+     "s": 36950,
+     "e": 37340
+    },
+    {
+     "w": "punti",
+     "s": 37400,
+     "e": 37790
+    },
+    {
+     "w": "sulla",
+     "s": 37850,
+     "e": 38240
+    },
+    {
+     "w": "curva",
+     "s": 38300,
+     "e": 38690
+    },
+    {
+     "w": "e",
+     "s": 38750,
+     "e": 39140
+    },
+    {
+     "w": "tracciamo",
+     "s": 39200,
+     "e": 39590
+    },
+    {
+     "w": "la",
+     "s": 39650,
+     "e": 40040
+    },
+    {
+     "w": "secante,",
+     "s": 40100,
+     "e": 40490
+    },
+    {
+     "w": "poi",
+     "s": 40550,
+     "e": 40940
+    },
+    {
+     "w": "avviciniamo",
+     "s": 41000,
+     "e": 41390
+    },
+    {
+     "w": "il",
+     "s": 41450,
+     "e": 41840
+    },
+    {
+     "w": "secondo",
+     "s": 41900,
+     "e": 42290
+    },
+    {
+     "w": "al",
+     "s": 42350,
+     "e": 42740
+    },
+    {
+     "w": "primo.",
+     "s": 42800,
+     "e": 43190
+    }
+   ]
+  },
+  {
+   "id": "t7",
+   "scene": "s4",
+   "kind": "sentence",
+   "start_ms": 47500,
+   "end_ms": 58000,
+   "text": "Il rapporto incrementale porta al limite, e il limite alla derivata, come mostra la figura.",
+   "words": [
+    {
+     "w": "Il",
+     "s": 47500,
+     "e": 48040
+    },
+    {
+     "w": "rapporto",
+     "s": 48100,
+     "e": 48640
+    },
+    {
+     "w": "incrementale",
+     "s": 48700,
+     "e": 49240
+    },
+    {
+     "w": "porta",
+     "s": 49300,
+     "e": 49840
+    },
+    {
+     "w": "al",
+     "s": 49900,
+     "e": 50440
+    },
+    {
+     "w": "limite,",
+     "s": 50500,
+     "e": 51040
+    },
+    {
+     "w": "e",
+     "s": 51100,
+     "e": 51640
+    },
+    {
+     "w": "il",
+     "s": 51700,
+     "e": 52240
+    },
+    {
+     "w": "limite",
+     "s": 52300,
+     "e": 52840
+    },
+    {
+     "w": "alla",
+     "s": 52900,
+     "e": 53440
+    },
+    {
+     "w": "derivata,",
+     "s": 53500,
+     "e": 54040
+    },
+    {
+     "w": "come",
+     "s": 54100,
+     "e": 54640
+    },
+    {
+     "w": "mostra",
+     "s": 54700,
+     "e": 55240
+    },
+    {
+     "w": "la",
+     "s": 55300,
+     "e": 55840
+    },
+    {
+     "w": "figura.",
+     "s": 55900,
+     "e": 56440
+    }
+   ]
+  }
+ ],
+ "events": [
+  {
+   "t_ms": 0,
+   "op": "scene",
+   "scene": "s1"
+  },
+  {
+   "t_ms": 1500,
+   "op": "ref",
+   "scene": "s1",
+   "target": "f"
+  },
+  {
+   "t_ms": 4900,
+   "op": "ref",
+   "scene": "s1",
+   "target": "f",
+   "sub": "m"
+  },
+  {
+   "t_ms": 6900,
+   "op": "ref",
+   "scene": "s1",
+   "target": "f",
+   "sub": "c"
+  },
+  {
+   "t_ms": 10500,
+   "op": "ref",
+   "scene": "s1",
+   "target": "d"
+  },
+  {
+   "t_ms": 15000,
+   "op": "scene",
+   "scene": "s2"
+  },
+  {
+   "t_ms": 16100,
+   "op": "ref",
+   "scene": "s2",
+   "target": "p"
+  },
+  {
+   "t_ms": 17300,
+   "op": "ref",
+   "scene": "s2",
+   "target": "p"
+  },
+  {
+   "t_ms": 18200,
+   "op": "ref",
+   "scene": "s2",
+   "target": "p"
+  },
+  {
+   "t_ms": 20000,
+   "op": "ref",
+   "scene": "s2",
+   "target": "c"
+  },
+  {
+   "t_ms": 21000,
+   "op": "ref",
+   "scene": "s2",
+   "target": "c"
+  },
+  {
+   "t_ms": 22000,
+   "op": "ref",
+   "scene": "s2",
+   "target": "c"
+  },
+  {
+   "t_ms": 25000,
+   "op": "predict",
+   "scene": "s2",
+   "arg": "Quanto fa $2+2$?"
+  },
+  {
+   "t_ms": 33000,
+   "op": "answer",
+   "scene": "s2",
+   "arg": "quattro"
+  },
+  {
+   "t_ms": 36000,
+   "op": "scene",
+   "scene": "s3"
+  },
+  {
+   "t_ms": 37000,
+   "op": "ref",
+   "scene": "s3",
+   "target": "g"
+  },
+  {
+   "t_ms": 38000,
+   "op": "ref",
+   "scene": "s3",
+   "target": "g",
+   "sub": "A"
+  },
+  {
+   "t_ms": 39000,
+   "op": "ref",
+   "scene": "s3",
+   "target": "g",
+   "sub": "B"
+  },
+  {
+   "t_ms": 40000,
+   "op": "ref",
+   "scene": "s3",
+   "target": "g",
+   "sub": "secante"
+  },
+  {
+   "t_ms": 42000,
+   "op": "ref",
+   "scene": "s3",
+   "target": "g",
+   "sub": "B",
+   "arg": "A"
+  },
+  {
+   "t_ms": 44500,
+   "op": "ref",
+   "scene": "s3",
+   "target": "g",
+   "sub": "tg"
+  },
+  {
+   "t_ms": 47000,
+   "op": "scene",
+   "scene": "s4"
+  },
+  {
+   "t_ms": 48000,
+   "op": "ref",
+   "scene": "s4",
+   "target": "dg"
+  },
+  {
+   "t_ms": 48500,
+   "op": "ref",
+   "scene": "s4",
+   "target": "dg",
+   "sub": "Rapporto"
+  },
+  {
+   "t_ms": 50000,
+   "op": "ref",
+   "scene": "s4",
+   "target": "dg",
+   "sub": "Rapporto",
+   "arg": "Limite"
+  },
+  {
+   "t_ms": 52000,
+   "op": "ref",
+   "scene": "s4",
+   "target": "dg",
+   "sub": "Limite",
+   "arg": "Derivata"
+  },
+  {
+   "t_ms": 54000,
+   "op": "ref",
+   "scene": "s4",
+   "target": "fg"
+  },
+  {
+   "t_ms": 55000,
+   "op": "ref",
+   "scene": "s4",
+   "target": "fg",
+   "sub": "c1"
+  },
+  {
+   "t_ms": 57000,
+   "op": "ref",
+   "scene": "s4",
+   "target": "fg",
+   "sub": "r1"
+  }
+ ],
+ "objects": {
+  "f": {
+   "kind": "formula",
+   "name": "f",
+   "latex": "E = \\htmlClass{part-m}{m}\\htmlClass{part-c}{c^2}",
+   "plain": "E = mc^2",
+   "parts": [
+    "m",
+    "c"
+   ],
+   "legend": {
+    "m": "massa",
+    "c": "velocità della luce"
+   }
+  },
+  "d": {
+   "kind": "def",
+   "name": "d",
+   "term": "Rapporto incrementale",
+   "latex": "\\frac{f(x+h)-f(x)}{h}",
+   "text": "Pendenza della secante tra $x$ e $x+h$."
+  },
+  "p": {
+   "kind": "proof",
+   "name": "p",
+   "title": "La derivata di $x^2$",
+   "steps": [
+    {
+     "latex": "\\frac{(x+h)^2-x^2}{h}",
+     "reason": "scriviamo il rapporto incrementale"
+    },
+    {
+     "latex": "= \\frac{2xh+h^2}{h}",
+     "reason": "sviluppiamo il quadrato"
+    },
+    {
+     "latex": "= 2x+h",
+     "reason": "semplifichiamo $h$"
+    }
+   ],
+   "step_dwell": [
+    1,
+    1,
+    1
+   ]
+  },
+  "c": {
+   "kind": "compare",
+   "name": "c",
+   "left": "Secante",
+   "right": "Tangente",
+   "rows": [
+    {
+     "label": "punti",
+     "a": "due",
+     "b": "uno"
+    },
+    {
+     "label": "pendenza",
+     "a": "$\\frac{\\Delta y}{\\Delta x}$",
+     "b": "$f'(x)$"
+    }
+   ],
+   "step_dwell": [
+    1,
+    1
+   ]
+  },
+  "g": {
+   "kind": "plot",
+   "name": "g",
+   "expr": "x^2/4",
+   "xmin": -1,
+   "xmax": 5,
+   "points": {
+    "A": {
+     "x": 1
+    },
+    "B": {
+     "x": 4
+    }
+   },
+   "lines": {
+    "secante": [
+     "A",
+     "B"
+    ]
+   },
+   "tangents": {
+    "tg": "A"
+   },
+   "areas": {},
+   "hlines": {},
+   "vlines": {},
+   "vectors": {}
+  },
+  "dg": {
+   "kind": "diagram",
+   "name": "dg",
+   "nodes": [
+    "Rapporto",
+    "Limite",
+    "Derivata"
+   ],
+   "edges": [
+    [
+     "Rapporto",
+     "Limite"
+    ],
+    [
+     "Limite",
+     "Derivata"
+    ]
+   ]
+  },
+  "fg": {
+   "kind": "figura",
+   "name": "fg",
+   "svg": "<svg viewBox=\"0 0 300 130\" xmlns=\"http://www.w3.org/2000/svg\"><circle id=\"c1\" cx=\"70\" cy=\"65\" r=\"45\" fill=\"#bfdbfe\" stroke=\"#1d4ed8\" stroke-width=\"3\"/><rect id=\"r1\" x=\"170\" y=\"20\" width=\"110\" height=\"90\" fill=\"#fde68a\" stroke=\"#b45309\" stroke-width=\"3\"/></svg>",
+   "ids": [
+    "c1",
+    "r1"
+   ]
+  }
+ },
+ "study": [
+  {
+   "scene": "Formula e definizione",
+   "items": [
+    {
+     "title": "Rapporto incrementale",
+     "latex": "\\frac{f(x+h)-f(x)}{h}",
+     "text": "Pendenza della secante."
+    },
+    {
+     "title": "Formula",
+     "latex": "E = mc^2",
+     "lines": [
+      "m: massa",
+      "c: velocità della luce"
+     ]
+    }
+   ]
+  }
+ ]
+}

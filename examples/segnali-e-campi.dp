@@ -1,0 +1,39 @@
+lezione: Segnali, fasori e campi
+velocita: +8%
+
+# Il fasore e il cerchio
+@c = plot param:(cos(t),sin(t)) t:[0,6.2832] equal  _o:circle(0,0,1) a:(0,0)->(0.8,0.6) b:(0,0)--(0.8,0) cx:(0.8,0)--(0.8,0.6) P=(0.8,0.6) xl:parte_reale yl:parte_immaginaria // Il fasore
+@s = plot cos(t) t:[0,6.2832] y:[-1.5,1.5] g2~sin(t) xl:angolo // Coseno e seno
+
+{c}Un segnale sinusoidale si può vedere come un vettore che gira lungo un cerchio.
+{c.a}Questo è il fasore, un vettore di lunghezza uno. {c.P}La sua punta percorre il cerchio.
+{c.b}La proiezione sull'asse orizzontale è il coseno, {c.cx}quella sull'asse verticale è il seno.
+{-c}{s}Se seguiamo queste due proiezioni nel tempo, otteniamo il coseno e {s.g2}il seno, due onde identiche ma sfasate di un quarto di giro.
+
+# Un impulso e il suo spettro
+@r = plot rect(t)*cos(2*pi*4*t) t:[-1,1] y:[-1.5,1.5] g2~rect(t) xl:tempo // Impulso modulato
+@k = plot sinc(t) t:[-4,4] g2~0.5*sinc(t/2) xl:frequenza // Spettro
+
+{r}Qui vediamo una portante a quattro cicli, tagliata da una finestra rettangolare. {r.g2}Questa è la finestra, che vale uno nell'intervallo e zero fuori.
+{-r}{k}Il suo spettro è una funzione sinc: se la finestra si allarga, lo spettro si restringe. {k.g2}Qui la finestra è larga il doppio, e il lobo principale è la metà.
+
+# Il diagramma di antenna
+@a = plot polar:abs(cos(2*t)) t:[0,6.2832] equal // Diagramma di radiazione
+@d = diagram src[Sorgente] -> tx[Trasmettitore] -> ch(+) -> rx[Ricevitore] -> dst[Destinatario] // Catena di comunicazione
+
+{a}Un'antenna non irradia allo stesso modo in tutte le direzioni. Il diagramma polare mostra quanta potenza va in ciascuna direzione: qui quattro lobi.
+{-a}{d}Mettiamo l'antenna nella catena di comunicazione. {d.src->tx}La sorgente alimenta il trasmettitore, {d.tx->ch}che invia il segnale nel canale, dove si somma il rumore. {d.ch->rx}Il ricevitore lo raccoglie, {d.rx->dst}e lo consegna al destinatario.
+
+# Campi
+@f = plot campo:(-y,x) x:[-2,2] y:[-1.4,1.4] equal // Campo rotante
+@e = plot campo:(x/(x^2+y^2+0.2),y/(x^2+y^2+0.2)) x:[-2,2] y:[-1.4,1.4] equal // Campo di una carica
+
+{f}Un campo vettoriale associa un vettore a ogni punto dello spazio. Questo ruota attorno all'origine.
+{-f}{e}Questo invece esce da una carica puntiforme: più ci si allontana, più il campo si indebolisce.
+
+# Onde nello spazio
+@w = surf sin(x)*cos(y) x:[-3,3] y:[-3,3] vista:32,-55 ruota // Superficie
+@p = surf none x:[0,6.28] y:[-1.5,1.5] z:[-1.5,1.5] vista:25,-60 E~(t,0,sin(t)) H~(t,sin(t),0) k:(0,0,0)->(6.28,0,0) t:[0,6.28] // Onda piana
+
+{w}Questa superficie mostra una funzione di due variabili: l'altezza dipende da entrambe le coordinate.
+{-w}{p}In un'onda piana il campo elettrico {p.E}oscilla in un piano, il campo magnetico {p.H}nell'altro, e {p.k}l'onda avanza in questa direzione.

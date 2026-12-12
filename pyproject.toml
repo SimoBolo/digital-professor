@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "dprof"
+version = "0.1.0"
+description = "Digital Professor: lezioni sincronizzate voce+slide generate da script compatti scritti da agenti AI"
+requires-python = ">=3.11"
+dependencies = ["edge-tts>=7.4"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8"]
+
+[project.scripts]
+dprof = "dprof.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+dprof = ["guide.md", "player/*", "player/vendor/katex/*", "player/vendor/katex/fonts/*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+markers = ["live: richiede rete (Edge TTS)"]
+addopts = "-m 'not live'"

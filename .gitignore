@@ -1,0 +1,11 @@
+.superpowers/
+__pycache__/
+*.pyc
+.pytest_cache/
+*.egg-info/
+out/
+work/
+.cache/
+node_modules/
+
+tests/js/fixture/out/

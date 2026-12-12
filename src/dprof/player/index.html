@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lezione</title>
+<link rel="stylesheet" href="vendor/katex/katex.min.css">
+<link rel="stylesheet" href="player.css">
+</head>
+<body>
+<div id="viewport">
+  <div id="slide-box">
+    <div id="slide">
+      <header class="slide-head"><h2 id="slide-title"></h2></header>
+      <section id="stage" data-n="0" aria-live="polite"></section>
+      <footer class="slide-foot"><span id="foot-title"></span><div id="subs" aria-live="off"></div><span id="foot-num"></span></footer>
+      <div id="cover">
+        <h1 id="cover-title"></h1>
+        <p>Premi spazio o &#9654; per iniziare la lezione</p>
+      </div>
+      <div id="predict" hidden>
+        <div class="predict-tag">Prova a prevedere</div>
+        <div id="predict-q"></div>
+        <div id="predict-a" hidden></div>
+        <button id="predict-go" type="button">Mostra la risposta</button>
+      </div>
+    </div>
+  </div>
+  <aside id="study" hidden aria-label="Termini e formule"></aside>
+</div>
+<div id="bar">
+  <div id="timeline" aria-label="Linea del tempo della lezione">
+    <div id="tl-track"><div id="tl-fill"></div></div>
+    <div id="tl-marks"></div>
+    <div id="tl-tip" role="tooltip" hidden></div>
+  </div>
+  <div id="controls">
+  <button id="btn-repeat" type="button" title="Ripeti il passaggio (R)">&#8634; Ripeti</button>
+  <button id="btn-prev" type="button" title="Passaggio precedente (&larr;)">&#9198;</button>
+  <button id="btn-play" type="button" title="Play/Pausa (spazio)">&#9654;</button>
+  <button id="btn-next" type="button" title="Passaggio successivo (&rarr;)">&#9197;</button>
+  <span id="time">0:00 / 0:00</span>
+  <label class="chap">Slide <select id="chapters" aria-label="Slide"></select></label>
+  <label>Velocit&agrave;
+    <select id="speed" aria-label="Velocit&agrave;">
+      <option value="0.75">0,75&times;</option><option value="1" selected>1&times;</option>
+      <option value="1.25">1,25&times;</option><option value="1.5">1,5&times;</option><option value="2">2&times;</option>
+    </select>
+  </label>
+  <button id="btn-subs" type="button" aria-pressed="true" title="Sottotitoli (S)">Sottotitoli</button>
+  <button id="btn-study" type="button" aria-pressed="false" title="Termini e formule (T)">Termini</button>
+  <button id="btn-fs" type="button" title="Schermo intero (F)">&#9974; Schermo intero</button>
+  </div>
+</div>
+<audio id="audio" src="audio.mp3" preload="auto"></audio>
+<script id="lesson-data" type="application/json">__LESSON_JSON__</script>
+<script src="vendor/katex/katex.min.js"></script>
+<script src="engine.js"></script>
+<script src="expr.js"></script>
+<script src="diagram.js"></script>
+<script src="plot.js"></script>
+<script src="surf.js"></script>
+<script src="figura.js"></script>
+<script src="render.js"></script>
+<script src="app.js"></script>
+<script src="audit.js"></script>
+</body>
+</html>
